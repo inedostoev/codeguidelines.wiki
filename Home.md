@@ -26,6 +26,8 @@ cp codeguidelines.py ../.git/hooks/codeguidelines.py
 cp pre-push ../.git/hooks/pre-push
 ```
 
-If something went wrong, you can contact with me on email: 
+If something went wrong, you can contact with me on email:
+ 
 nedostoev.ka@phystech.edu
+
 inedostoev@gmail.com
